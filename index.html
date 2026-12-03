@@ -2,236 +2,347 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>ENG1 - Group 2 Team 1</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=IM+Fell+English&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENG1 Group 2 Team 1</title>
+
     <style>
-        body { 
-            background-color: #1a1025; 
-            font-family: "IM Fell English", Georgia, serif; 
-            font-size: 19px; 
-            color: #5fa883; 
-            padding: 20px 40px;
+        * {
+            box-sizing: border-box;
         }
-        h1, h2, h3 { 
-            font-family: "Cinzel", Georgia, serif; 
-            color: #b89be0; 
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #f4f6fa;
+            color: #263247;
+            line-height: 1.6;
         }
-        a { 
-            color: #b89be0; 
+
+        /* Header */
+        header {
+            background: #172b4d;
+            color: white;
+            padding: 3.5rem 1.5rem;
+            text-align: center;
         }
-        .gantt-section {
-            margin-top: 40px;
-            max-width: 950px;
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0 0 0.5rem;
+            letter-spacing: -1px;
         }
-        .gantt-card {
-            margin-bottom: 35px;
+
+        header p {
+            color: #c5d1e3;
+            margin: 0;
+            font-size: 1rem;
         }
-        .gantt-card h3 {
-            margin-bottom: 8px;
+
+        .accent {
+            width: 50px;
+            height: 4px;
+            background: #48b5a2;
+            margin: 1.5rem auto 0;
+            border-radius: 5px;
         }
-        .gantt-card img {
-            max-width: 100%;
-            height: auto;
-            border: 1px solid #4a3b69;
+
+        /* Main content */
+        main {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #172b4d;
+            margin-bottom: 1rem;
+        }
+
+        /* Introduction */
+        .intro {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+
+        .intro p {
+            margin-top: 0;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 1.5rem;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.7rem 1.3rem;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s ease;
+        }
+
+        .primary {
+            background: #238b7c;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #176f63;
+        }
+
+        .secondary {
+            background: #e9eef5;
+            color: #172b4d;
+        }
+
+        .secondary:hover {
+            background: #d8e1ed;
+        }
+
+        /* Team */
+        .team {
+            background: white;
+            padding: 1.5rem 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 1rem;
+        }
+
+        .member {
+            background: #edf2f8;
+            color: #263e5c;
+            padding: 0.5rem 0.9rem;
             border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        /* Deliverables */
+        .deliverables {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .document {
+            background: white;
+            padding: 1.4rem;
+            border-radius: 10px;
+            border: 1px solid #e7ebf1;
+            text-decoration: none;
+            color: inherit;
+            transition: 0.2s ease;
             display: block;
         }
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            margin-bottom: 35px;
-            border: 1px solid #4a3b69;
+
+        .document:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-color: #48b5a2;
         }
-        th, td {
-            border: 1px solid #4a3b69;
-            padding: 8px 12px;
-            text-align: left;
+
+        .document h3 {
+            margin: 0 0 0.4rem;
+            color: #238b7c;
+            font-size: 1.05rem;
         }
-        th {
-            background-color: #2a1b3d;
-            color: #b89be0;
-            font-family: "Cinzel", Georgia, serif;
+
+        .document p {
+            margin: 0;
+            color: #68778b;
+            font-size: 0.9rem;
         }
-        hr {
-            border: 0;
-            border-top: 1px solid #3d2b52;
-            margin: 30px 0;
+
+        .document .file-type {
+            font-size: 0.75rem;
+            color: #8996a8;
+            margin-top: 1rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #8996a8;
+            font-size: 0.85rem;
+            border-top: 1px solid #e2e7ee;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 2.5rem 1rem;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .deliverables {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                margin-top: 1.5rem;
+            }
         }
     </style>
 </head>
+
 <body>
-    <h1>Call of Goosulhu</h1>
-    <ul>
-        <li>Requirements - <a href="Req1.pdf" target="_blank">View</a> | <a href="Req1.pdf" download="Req1.pdf">Download</a></li>
-        <li>Architecture - <a href="Arch1.pdf" target="_blank">View</a> | <a href="Arch1.pdf" download="Arch1.pdf">Download</a></li>
-        <li>Planning - <a href="Plan1.pdf" target="_blank">View</a> | <a href="Plan1.pdf" download="Plan1.pdf">Download</a></li>
-        <li>Risk Assessment - <a href="Risk1.pdf" target="_blank">View</a> | <a href="Risk1.pdf" download="Risk1.pdf">Download</a></li>
-        <li>Implementation - <a href="Impl1.pdf" target="_blank">View</a> | <a href="Impl1.pdf" download="Impl1.pdf">Download</a></li>
-        <li>Playable Game (.jar) - <a href="https://github.com/ENG1-CallOfGoosulhu/eng1-callofgoosulhu.github.io/releases/download/v1.0.0/CallOfGoosulhu-1.0.0.jar">Download Executable JAR</a></li>
-        <li><a href="https://github.com/ENG1-CallOfGoosulhu/CallOfGoosulhu" target="_blank">Game Repository</a></li>
-    </ul>
 
-    <hr>
+<header>
+    <h1>ENG1 Group 2 Team 1</h1>
+    <p>Engineering 1 | Assessment 2 | University of York</p>
+    <div class="accent"></div>
+</header>
 
-    <div class="gantt-section">
-        <h2>Weekly Gantt Chart Progression</h2>
+<main>
 
-        <div class="gantt-card">
-            <h3>Week 1</h3>
-            <img src="Week1 gantt chart.png" alt="Week 1 Gantt Chart">
+    <section class="intro">
+        <h2>Welcome</h2>
+        <p>
+            Welcome to the ENG1 Assessment 2 project website for QuackDown,
+            extended from Team 10 Group 2's Assessment 1 project.
+            Here you can find our project source code, download the game,
+            and access all Assessment 2 and original Assessment 1 deliverables.
+        </p>
+
+        <div class="buttons">
+            <a class="button primary"
+               href="resources/a2/QuackDown.jar" download>
+                ↓ Download Game
+            </a>
+
+            <a class="button secondary"
+               href="https://github.com/ENG1-CallOfGoosulhu/QuackDown"
+               target="_blank" rel="noopener noreferrer">
+                View Source Code ↗
+            </a>
         </div>
+    </section>
 
-        <div class="gantt-card">
-            <h3>Week 2</h3>
-            <img src="Week2 gantt chart.png" alt="Week 2 Gantt Chart">
+    <section class="team">
+        <h2>Our Team</h2>
+        <p>Meet the members of ENG1 Group 2 Team 1.</p>
+
+        <div class="team-members">
+            <span class="member">Nadrat Abdulsalam</span>
+            <span class="member">Jack Boothe</span>
+            <span class="member">Stefan Genes</span>
+            <span class="member">Liv Howard</span>
+            <span class="member">Lisa Maiorova</span>
+            <span class="member">Charlie Phillips</span>
+            <span class="member">Gefen Silver</span>
+            <span class="member">Milan Zsigoszki</span>
         </div>
+    </section>
 
-        <div class="gantt-card">
-            <h3>Week 3</h3>
-            <img src="Week3 gantt chart.png" alt="Week 3 Gantt Chart">
+    <section>
+        <h2>Assessment 2 Deliverables</h2>
+        <p>Access our Assessment 2 reports below.</p>
+
+        <div class="deliverables">
+
+            <a class="document" href="resources/a2/Change2.pdf" target="_blank">
+                <h3>01. Change Report</h3>
+                <p>Change process and justification of updates to Assessment 1 deliverables.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/a2/Impl2.pdf" target="_blank">
+                <h3>02. Implementation</h3>
+                <p>Third-party libraries, licences, and Assessment 2 implementation status.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/a2/Test2.pdf" target="_blank">
+                <h3>03. Software Testing</h3>
+                <p>Testing methodology, results, statistics, and coverage links.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/a2/Eval2.pdf" target="_blank">
+                <h3>04. User Evaluation</h3>
+                <p>Task-based user evaluation method and usability severity ratings.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/a2/CI2.pdf" target="_blank">
+                <h3>05. Continuous Integration</h3>
+                <p>CI approach, GitHub Actions pipelines, and YAML configuration.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
         </div>
+    </section>
 
-        <div class="gantt-card">
-            <h3>Week 4</h3>
-            <img src="Week4 gantt chart.png" alt="Week 4 Gantt Chart">
+    <section>
+        <h2>Original Assessment 1 Deliverables (Team 10 Group 2)</h2>
+        <p>Original Assessment 1 deliverables inherited from Team 10 Group 2.</p>
+
+        <div class="deliverables">
+
+            <a class="document" href="resources/Req1.pdf" target="_blank">
+                <h3>01. Requirements</h3>
+                <p>Project requirements and specifications.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/Arch1.pdf" target="_blank">
+                <h3>02. Architecture</h3>
+                <p>System architecture and design decisions.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/Plan1.pdf" target="_blank">
+                <h3>03. Planning</h3>
+                <p>Method selection and project planning.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/Risk1.pdf" target="_blank">
+                <h3>04. Risk Assessment</h3>
+                <p>Identification of risks and mitigation strategies.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="resources/Impl1.pdf" target="_blank">
+                <h3>05. Implementation</h3>
+                <p>Implementation details and project development.</p>
+                <div class="file-type">PDF DOCUMENT ↗</div>
+            </a>
+
+            <a class="document" href="https://lucid.app/lucidchart/213d4569-1aac-4ebe-8e5f-2feeb06025f2/edit?viewport_loc=-3741%2C-622%2C7122%2C3257%2C0_0&invitationId=inv_74054595-2865-4016-9bc8-e884fbb61527" target="_blank">
+                <h3>06. UML Diagram</h3>
+                <p>A UML of the classes used in the architecture</p>
+                <div class="file-type">LUCID CHART ↗</div>
+            </a>
+
         </div>
+    </section>
 
-        <div class="gantt-card">
-            <h3>Week 5</h3>
-            <img src="Week5 gantt chart.png" alt="Week 5 Gantt Chart">
-        </div>
+</main>
 
-        <div class="gantt-card">
-            <h3>Week 6</h3>
-            <img src="Week6 gantt chart.png" alt="Week 6 Gantt Chart">
-        </div>
-    </div>
+<footer>
+    ENG1 Group 2 Team 1 | University of York | 2026–2027
+</footer>
 
-    <hr>
-
-    <div class="gantt-section">
-        <h2>Initial CRC Cards &amp; Week 3 Interim Diagram</h2>
-
-        <h3>CRC Cards</h3>
-        <table>
-            <thead>
-                <tr>
-                    <th>Class</th>
-                    <th>Responsibilities</th>
-                    <th>Collaborators</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Main</td>
-                    <td>Sets up window, loads map, and runs game loop</td>
-                    <td>GameWorld, GameTimer, Player</td>
-                </tr>
-                <tr>
-                    <td>GameWorld</td>
-                    <td>Stores, updates, and draws all entities</td>
-                    <td>Entity, Player, Goose</td>
-                </tr>
-                <tr>
-                    <td>Entity</td>
-                    <td>Base class for object position and drawing</td>
-                    <td>None</td>
-                </tr>
-                <tr>
-                    <td>Player</td>
-                    <td>Moves player and tracks sanity</td>
-                    <td>Entity, InputManager, Inventory</td>
-                </tr>
-                <tr>
-                    <td>InputManager</td>
-                    <td>Checks keyboard keys (WASD and P)</td>
-                    <td>None</td>
-                </tr>
-                <tr>
-                    <td>GameTimer</td>
-                    <td>Counts down from 5 minutes and pauses game</td>
-                    <td>InputManager</td>
-                </tr>
-                <tr>
-                    <td>Goose</td>
-                    <td>Wanders around map and chases player</td>
-                    <td>Entity, Player</td>
-                </tr>
-                <tr>
-                    <td>Inventory</td>
-                    <td>Holds and uses player items</td>
-                    <td>Player, Goose</td>
-                </tr>
-                <tr>
-                    <td>HiddenEvent</td>
-                    <td>Triggers hidden events on the map</td>
-                    <td>Entity, Player</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <div class="gantt-card">
-            <h3>Week 3 Interim Class Diagram</h3>
-            <img src="interim-diagram.png" alt="Week 3 Interim Class Diagram">
-        </div>
-        
-        <div class="gantt-card">
-            <h3>Final Class Diagram</h3>
-            <img src="class_diagram.png" alt="Final Class Diagram">
-        </div>
-
-        <div class="gantt-card">
-            <h3>Work Breakdown Structure</h3>
-            <img src="wbs.png" alt="Work Breakdown Structure">
-        </div>
-    </div>
-
-    <hr>
-
-    <div class="gantt-section">
-        <h2>Team</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>GitHub</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Nadrat Abdulsalam</td>
-                    <td><a href="https://github.com/nadrat-a">nadrat-a</a></td>
-                </tr>
-                <tr>
-                    <td>Jack Boothe</td>
-                    <td><a href="https://github.com/JackBoothe">JackBoothe</a></td>
-                </tr>
-                <tr>
-                    <td>Stefan Genes</td>
-                    <td><a href="https://github.com/stefangenes1">stefangenes1</a></td>
-                </tr>
-                <tr>
-                    <td>Liv Howard</td>
-                    <td><a href="https://github.com/Lionraider12">Lionraider12</a></td>
-                </tr>
-                <tr>
-                    <td>Lisa Maiorova</td>
-                    <td><a href="https://github.com/ellsabetthh">ellsabetthh</a></td>
-                </tr>
-                <tr>
-                    <td>Charlie Phillips</td>
-                    <td><a href="https://github.com/Charlie-EM-Phillips">Charlie-EM-Phillips</a><br><a href="https://github.com/ENG1-CallOfGoosulhu">ENG1-CallOfGoosulhu</a></td>
-                </tr>
-                <tr>
-                    <td>Gefen Silver</td>
-                    <td><a href="https://github.com/Virrtual">Virrtual</a></td>
-                </tr>
-                <tr>
-                    <td>Milan Zsigoszki</td>
-                    <td><a href="https://github.com/hkd535">hkd535</a></td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
 </body>
 </html>
